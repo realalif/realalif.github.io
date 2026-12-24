@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Real Alif</title>
+<title>Real Alif — Classic Edition · Developer · Entrepreneur · Project Lead</title>
 <meta name="copyright" content="Copyright 2026 Real Alif. All rights reserved.">
 <meta name="robots" content="index, follow">
 <meta name="claude:search" content="Portfolio of Real Alif, a developer, entrepreneur and project lead from Bangladesh. Pages cover profile, experience, a dark interactive project map with a floating project card and project list, every skill with stats, and contact. Dark and orange interface with animated page transitions, scroll reveals and count-up numbers.">
@@ -251,9 +251,24 @@ body[data-p=skills] .b1{--c:#79b4de}body[data-p=skills] .b2{--c:#f0c35a}
 @keyframes dglow{from{box-shadow:0 0 0 0 #ff8a1f55}to{box-shadow:0 0 22px 4px #ff8a1f99}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}.rv,.cat .sk,.interest .sk{opacity:1;translate:none;scale:1;filter:none}.chart .bw i,.bar i{scale:1}.curtain{display:none}}
 </style>
+
+
+<style id="edition-switch-style">
+/* Portfolio edition switcher */
+.edition-switch{display:flex;align-items:center;gap:5px;width:min(100%,720px);margin:0 auto 28px;padding:6px;background:#101012;border:1px solid rgba(255,255,255,.10);border-radius:999px;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.edition-switch a{display:flex;align-items:center;justify-content:center;flex:1;min-height:54px;padding:12px 18px;border-radius:999px;color:#aaa9ad;font-size:clamp(13px,2vw,17px);font-weight:800;letter-spacing:-.025em;text-align:center;text-decoration:none;transition:background .25s,color .25s,transform .25s}
+.edition-switch a:hover{color:#fff}
+.edition-switch a[aria-current="page"]{background:#ff8b1f;color:#17100a;box-shadow:0 4px 18px rgba(255,139,31,.22)}
+.edition-switch .switch-mark{font:500 9px var(--mono,monospace);letter-spacing:.12em;opacity:.65;margin-left:8px}
+@media(max-width:480px){.edition-switch{padding:4px;margin-bottom:22px}.edition-switch a{min-height:48px;padding:10px 8px;font-size:12px}.edition-switch .switch-mark{display:none}}
+</style>
 </head>
 <body data-p="home">
 <main class="app">
+  <nav class="edition-switch" aria-label="Portfolio edition">
+    <a href="classic.html" aria-current="page">Classic <span class="switch-mark">V1</span></a>
+    <a href="editorial.html">Editorial <span class="switch-mark">V2</span></a>
+  </nav>
 
 <!-- HOME -->
 <section class="pg on" id="home">
@@ -291,6 +306,7 @@ body[data-p=skills] .b1{--c:#79b4de}body[data-p=skills] .b2{--c:#f0c35a}
   </div>
   <div class="tl">
     <article class="item" data-s="plat"><h2>Minecraft Bangladesh (MCBD)</h2><div class="org">Senior Executive · Partnership Manager · Head of Technical Department · Discord Management</div><ul><li>Partnership management and business development</li><li>Discord server management and staff coordination</li><li>Technical operations and community campaigns</li></ul></article>
+    <article class="item" data-s="plat"><h2>MCBD Partnership Portal</h2><div class="org">Developer · Minecraft Bangladesh (MCBD)</div><ul><li>Developed the partnership application and management portal</li><li>Automated partnership workflows, agreements and email communication</li><li>Implemented paid-plan payment submission and verification flow</li><li><a href="https://pms.serverhub.page" target="_blank" rel="noopener" style="color:#ff8a1f">pms.serverhub.page ↗</a></li></ul></article>
     <article class="item" data-s="plat"><h2>Server Hub</h2><div class="org">Founding Member · Lead Developer</div><ul><li>Backend, frontend, database and platform architecture</li><li>Server listing, voting and ranking systems</li><li>Payment and webstore integration</li></ul></article>
     <article class="item" data-s="own"><span class="st">Community</span><h2>Minds in Behind (MIB)</h2><div class="org">Founder · Project Initiator · Community Project Lead</div><ul><li>Professional networking for people behind Bangladesh's Minecraft industry</li><li>Recruitment, technical discussion and knowledge sharing</li><li>Dedicated networking, support and forum channels</li></ul></article>
     <article class="item" data-s="own"><span class="st">Planned</span><h2>SkyTrix Studio</h2><div class="org">Founder / Project Lead</div><ul><li>Development studio for the Minecraft sector, offering many development services</li><li>Server setup, plugin and mod configuration, GUI and map development</li><li>Discord bots and servers, Pterodactyl infrastructure, PHP websites, graphics, promotional trailers and technical maintenance</li></ul></article>
@@ -419,6 +435,7 @@ body[data-p=skills] .b1{--c:#79b4de}body[data-p=skills] .b2{--c:#f0c35a}
     {k:"Crafteo",n:"Crafteo",cat:"shop",tag:"Commerce",r:"Founder · Owner · Web Developer",d:"An independently owned Minecraft-focused store for real merchandise, themed products, Minecoins and digital goods.",u:"https://crafteo.shop",x:250,y:300,t:["E-commerce","Web development","Business"]},
     {k:"Snowfall AI",n:"Snowfall AI",cat:"tech",tag:"AI chatbot",r:"Creator · Developer",d:"A private AI Discord chatbot built for the MCBD ecosystem, with Bangla and English chat and persistent history.",u:"",x:600,y:260,t:["Node.js","Discord.js","Groq API"]},
     {k:"Server Hub",n:"Server Hub",cat:"tech",tag:"Platform",r:"Founding Member · Lead Developer",d:"A Minecraft server listing, discovery and voting platform operating under MCBD.",u:"https://serverhub.page",x:460,y:470,t:["Frontend + Backend","Payments"]},
+     {k:"MCBD Partnership Portal",n:"MCBD Partnership Portal",cat:"tech",tag:"Partnership platform",r:"Developer",d:"A partnership application and management portal for Minecraft Bangladesh, with automated applications, agreements, email updates and paid-plan payment verification.",u:"https://pms.serverhub.page",x:690,y:430,t:["PHP","Automation","Partnership management","Payment workflow"]},
     {k:"MIB",n:"Minds in Behind (MIB)",cat:"community",tag:"Community",r:"Founder · Project Initiator · Community Project Lead",d:"A professional networking initiative connecting people who work behind Bangladesh's Minecraft industry, with networking, support and forum channels.",u:"",x:300,y:600,t:["Networking","Recruitment","Knowledge sharing"]},
     {k:"Ferry Simulator",n:"Ferry Simulator",cat:"studio",tag:"Game",r:"Game development project",d:"A game built around Bangladesh's ferry system, covering terminals, docking, vehicles and driving physics.",u:"",x:640,y:600,t:["Game dev","Driving physics","Mobile optimization"]},
     {k:"SkyTrix Studio",n:"SkyTrix Studio",cat:"studio",tag:"Planned",r:"Minecraft development studio · Founder / Project Lead",d:"A Minecraft-sector development studio offering many development services: server setup, plugin, mod and script configuration, GUI and map development, Discord bot and server setup, Pterodactyl infrastructure, PHP websites, graphics, promotional trailers and technical maintenance.",u:"",x:520,y:740,t:["Minecraft dev","Discord bots","Pterodactyl"]}
